@@ -19,6 +19,8 @@ Visit our homepage at [Oqura.ai](https://oqura-homepage.vercel.app/)
 
 | Project | Description |
 |---------|-------------|
+| [**wisdom**](https://github.com/Oqura-ai/wisdom) | Attention is what your coding agents need |
+| [**optim-jev**](https://github.com/Oqura-ai/optim-jev) | Jev based decision tools for claude code and codex |
 | [**deepdoc**](https://github.com/Oqura-ai/deepdoc) | Terminal based deep research agent for report generation on local file resources |
 | [**local-datagen-cli**](https://github.com/Oqura-ai/local-datagen-cli) | Synthetic dataset generation workflow using local file resources for finetuning LLMs |
 | [**deepresearch-datagen-cli**](https://github.com/Oqura-ai/deepresearch-datagen-cli) | Using deep research workflow to generate datasets for finetuning LLMs |
